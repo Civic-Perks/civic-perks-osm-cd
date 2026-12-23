@@ -1,0 +1,36 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "CD",
+  "name": "Democratic Republic of the Congo"
+ },
+ "at": "2026-12-23T16:56:56Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 954,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 954,
+   "bytes": 78003,
+   "south": -13.4925,
+   "north": 5.1013
+  }
+ ],
+ "bytes": 78003,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 22,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 22,
+    "bytes": 2790
+   }
+  ],
+  "bytes": 2790,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}

@@ -4,51 +4,77 @@
   "iso": "CD",
   "name": "Democratic Republic of the Congo"
  },
- "at": "2026-12-05T09:30:31Z",
+ "at": "2026-12-23T16:56:56Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 27918,
+ "count": 47748,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 10993,
-   "bytes": 899795
+   "count": 12598,
+   "bytes": 899750,
+   "south": -13.4925,
+   "north": -4.4315
   },
   {
    "file": "places/part-0002.json",
-   "count": 10823,
-   "bytes": 899783
+   "count": 11862,
+   "bytes": 899748,
+   "south": -4.4316,
+   "north": -3.8771
   },
   {
    "file": "places/part-0003.json",
-   "count": 6102,
-   "bytes": 504925
+   "count": 11847,
+   "bytes": 899756,
+   "south": -3.877,
+   "north": 0.122
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 11441,
+   "bytes": 869429,
+   "south": 0.1219,
+   "north": 5.1076
   }
  ],
- "bytes": 2304503,
+ "bytes": 3568683,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
-  "count": 17902,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
+  "count": 17906,
   "parts": [
    {
     "file": "cities/part-0001.json",
-    "count": 13867,
-    "bytes": 899772
+    "count": 13866,
+    "bytes": 899794,
+    "south": -13.35,
+    "north": 0.6167
    },
    {
     "file": "cities/part-0002.json",
-    "count": 4035,
-    "bytes": 253351
+    "count": 4040,
+    "bytes": 253678,
+    "south": 0.6167,
+    "north": 5.2553
    }
   ],
-  "bytes": 1153123,
-  "row": "[id, lat, lon, name, kind]",
-  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+  "bytes": 1153472
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-23T16:56:56Z",
+  "count": 954,
+  "routes": 22,
+  "parts": 1,
+  "routeParts": 1,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-cd",
  "repositoryOf": 1,
  "repositoryIndex": 1,
- "cells": 6123
+ "cells": 13085
 }

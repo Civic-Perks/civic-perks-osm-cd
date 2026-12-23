@@ -4,8 +4,9 @@ The named places and the cities of **Democratic Republic of the Congo** (CD), cu
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 27,918 places in 3 part(s) of this repository
-- 17,902 cities, towns, villages and hamlets in 2 file(s) under `cities/`
+- 47,748 places in 4 part(s) of this repository
+- 17,906 cities, towns, villages and hamlets in 2 file(s) under `cities/`
+- 954 transport stops and 22 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -15,7 +16,7 @@ country's OpenStreetMap extract by `mirror/country_jobs/` in the Civic Perks rep
 
 ## Cities
 
-The cities and towns this repository names — **60 cities**, **567 towns** and 17,275 smaller settlements, 17,902 rows in all:
+The cities and towns this repository names — **60 cities**, **567 towns** and 17,279 smaller settlements, 17,906 rows in all:
 
 | City | Kind | Latitude | Longitude |
 | --- | --- | ---: | ---: |
@@ -120,7 +121,7 @@ The cities and towns this repository names — **60 cities**, **567 towns** and 
 | Bengamisa | town | 0.9259 | 25.2138 |
 | Benze | town | -5.9528 | 28.2106 |
 | Beya-Bwanga | town | -5.0482 | 22.1643 |
-| Bibanga | town | -6.2641 | 23.9303 |
+| Bibanga | town | -6.2640 | 23.9307 |
 | Bibanga | town | -6.2637 | 23.9301 |
 | Bikoro | town | -0.7367 | 18.1339 |
 | Bili | town | 4.5631 | 19.9369 |
@@ -135,7 +136,7 @@ The cities and towns this repository names — **60 cities**, **567 towns** and 
 | Bokata | town | 2.2709 | 23.0598 |
 | Bokila | town | -4.0130 | 21.7710 |
 | Bokondji Mission | town | 2.4136 | 18.6442 |
-| Bokoro | town | -2.8719 | 18.3632 |
+| Bokoro | town | -2.8721 | 18.3640 |
 | Bokoro | town | -2.8642 | 18.3635 |
 | Bokote | town | -0.2125 | 20.2083 |
 | Bokungu | town | -0.6096 | 22.3122 |
@@ -179,7 +180,7 @@ The cities and towns this repository names — **60 cities**, **567 towns** and 
 | Bétou | town | 3.0595 | 18.5142 |
 | Camp Mindonga | town | 2.2880 | 22.9045 |
 | Cinq ans | town | -10.7390 | 25.4855 |
-| Cité Kapata | town | -10.7579 | 25.3933 |
+| Cité Kapata | town | -10.7593 | 25.3949 |
 | Dekese | town | -3.4926 | 21.3772 |
 | Demba | town | -5.4986 | 22.2709 |
 | Demba | town | -5.4690 | 22.2733 |
@@ -216,7 +217,7 @@ The cities and towns this repository names — **60 cities**, **567 towns** and 
 | Elila | town | -3.2815 | 28.1173 |
 | Elinga-Mpango | town | -1.9897 | 24.2205 |
 | Eringeti | town | 0.8519 | 29.6124 |
-| Faradje | town | 3.7046 | 29.7120 |
+| Faradje | town | 3.7238 | 29.7105 |
 | Faradje | town | 3.7319 | 29.7065 |
 | Fatundu | town | -4.1168 | 17.2193 |
 | Feshi | town | -6.1312 | 18.1496 |
@@ -229,7 +230,7 @@ The cities and towns this repository names — **60 cities**, **567 towns** and 
 | Gungu | town | -5.7382 | 19.3078 |
 | Gwaka | town | 2.4719 | 20.0787 |
 | Iba | town | -2.7948 | 17.8441 |
-| Ibambi | town | 2.3563 | 27.6269 |
+| Ibambi | town | 2.3580 | 27.6300 |
 | Idumbe | town | -3.9340 | 21.5530 |
 | Ikela | town | -1.0534 | 23.3588 |
 | Ingbea | town | 2.4121 | 28.2928 |
@@ -245,7 +246,7 @@ The cities and towns this repository names — **60 cities**, **567 towns** and 
 | Ishasha | town | -0.7369 | 29.6237 |
 | Izono I | town | -2.5810 | 17.5265 |
 | Izono II | town | -2.5878 | 17.5473 |
-| Kabalo | town | -6.0501 | 26.9170 |
+| Kabalo | town | -6.0519 | 26.9165 |
 | Kabalo | town | -6.0501 | 26.9161 |
 | Kabambare | town | -4.6910 | 27.6919 |
 | Kabimba | town | -5.5635 | 29.3433 |
@@ -294,7 +295,7 @@ The cities and towns this repository names — **60 cities**, **567 towns** and 
 | Kashuga | town | -1.0557 | 28.9900 |
 | Kasomeno | town | -10.7547 | 28.2802 |
 | Kasongo | town | -4.4284 | 26.6700 |
-| Kasongo Lunda | town | -6.4778 | 16.8191 |
+| Kasongo Lunda | town | -6.4803 | 16.8206 |
 | Kasongo-Lunda | town | -6.4786 | 16.8168 |
 | Kasumbalesa | town | -12.2026 | 27.7963 |
 | Kasungeshi | town | -8.9384 | 27.3802 |
@@ -331,7 +332,7 @@ The cities and towns this repository names — **60 cities**, **567 towns** and 
 | Kimvula | town | -5.7151 | 15.9595 |
 | Kimwenza | town | -4.4600 | 15.2890 |
 | Kinda | town | -9.3056 | 25.0582 |
-| Kingamyambo | town | -10.6599 | 25.3948 |
+| Kingamyambo | town | -10.6563 | 25.3987 |
 | Kingandu MC | town | -5.5051 | 18.4111 |
 | Kinganga | town | -5.2964 | 13.7396 |
 | Kingombe | town | -2.5935 | 26.6493 |
@@ -381,7 +382,7 @@ The cities and towns this repository names — **60 cities**, **567 towns** and 
 | Limpoko | town | 2.4386 | 19.1894 |
 | Lokandu | town | -2.5370 | 25.7474 |
 | Lokenie | town | -4.0787 | 25.9133 |
-| Lomela | town | -2.2816 | 23.3711 |
+| Lomela | town | -2.2836 | 23.3689 |
 | Lomela | town | -2.2799 | 23.3657 |
 | Lowe | town | -3.7713 | 25.9343 |
 | Luali | town | -5.1070 | 12.4887 |
@@ -558,7 +559,7 @@ The cities and towns this repository names — **60 cities**, **567 towns** and 
 | Panu | town | -3.7986 | 19.1178 |
 | Patambamba | town | -4.6750 | 21.5830 |
 | Patu | town | -5.4992 | 13.0062 |
-| Pawa | town | 2.5279 | 27.7011 |
+| Pawa | town | 2.5238 | 27.7006 |
 | Pay Kongila | town | -5.4520 | 18.3438 |
 | Pianga-Makeshi | town | -4.4888 | 21.5784 |
 | Pinga | town | -0.9840 | 28.7020 |
@@ -612,7 +613,7 @@ The cities and towns this repository names — **60 cities**, **567 towns** and 
 | Tshumbiri | town | -2.6388 | 16.2445 |
 | Ubundu | town | -0.3577 | 25.4321 |
 | UZK | town | -10.6843 | 25.4464 |
-| Vanga | town | -4.4206 | 18.4251 |
+| Vanga | town | -4.4222 | 18.4234 |
 | Viadana | town | 2.8664 | 27.1944 |
 | Village 49,Masabe | town | 4.2656 | 23.5974 |
 | Vura | town | 2.9091 | 30.8825 |
